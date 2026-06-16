@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="laranja">#FF7A1A</color>
+    <color name="laranja_claro">#FFB259</color>
+    <color name="laranja_escuro">#F26A0A</color>
+    <color name="fundo">#000000</color>
+    <color name="branco">#FFFFFF</color>
+    <color name="cinza">#9E9E9E</color>
+</resources>
