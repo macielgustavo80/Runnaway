@@ -34,6 +34,10 @@
             android:name=".presentation.CorridaActivity"
             android:exported="false" />
 
+        <activity
+            android:name=".presentation.PerfilActivity"
+            android:exported="false" />
+
     </application>
 
 </manifest>
