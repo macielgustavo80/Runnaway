@@ -1,5 +1,8 @@
 package com.ifpr.wearostemplate.presentation.baseclasses
 
 data class Corrida(
-    //adicione aqui os atributos da classe
+    val distancia: Double = 0.0,
+    val tempo: Long = 0L,
+    val ritmo: String = "",
+    val data: String = ""
 )

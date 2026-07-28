@@ -1,8 +1,15 @@
 <resources>
     <string name="app_name">WearOSTemplate</string>
-    <!--
-    This string is used for square devices and overridden by hello_world in
-    values-round/strings.xml for round devices.
-    -->
     <string name="hello_world">From the Square world,\nHello, %1$s!</string>
+    <string name="iniciar_corrida">Iniciar corrida</string>
+    <string name="parar_corrida">Parar corrida</string>
+    <string name="perfil">Perfil</string>
+    <string name="runnaway">runnaway</string>
+    <string name="slogan">do it for yourself</string>
+    <string name="timer_default">00:00</string>
+    <string name="gps">GPS</string>
+    <string name="correndo">Correndo</string>
+    <string name="start_run">START RUN</string>
+    <string name="frequencia_cardiaca">Frequência cardíaca</string>
+    <string name="valor_vazio">--</string>
 </resources>
