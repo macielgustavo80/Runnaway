@@ -3,62 +3,11 @@
     xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@drawable/bg_screen"
-    android:gravity="center"
     android:orientation="vertical"
-    android:padding="12dp">
-
-    <ImageView
-        android:layout_width="28dp"
-        android:layout_height="28dp"
-        android:src="@drawable/ic_person"
-        android:contentDescription="Perfil" />
 
     <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="PERFIL"
-        android:textColor="@color/laranja"
-        android:textSize="14sp"
-        android:textStyle="bold"
-        android:letterSpacing="0.08"
-        android:layout_marginTop="2dp"
-        android:layout_marginBottom="4dp" />
-
-    <EditText
-        android:id="@+id/edtNome"
-        android:layout_width="130dp"
-        android:layout_height="wrap_content"
-        android:hint="Seu nome"
-        android:textColor="@color/branco"
-        android:textColorHint="@color/cinza"
-        android:textSize="13sp"
         android:gravity="center"
-        android:inputType="textPersonName"
-        android:layout_marginBottom="6dp" />
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Corridas: 12"
-        android:textColor="@color/branco"
-        android:textSize="11sp" />
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Total: 48.5 km"
-        android:textColor="@color/laranja"
-        android:textSize="11sp"
-        android:layout_marginBottom="6dp" />
-
-    <Button
-        android:id="@+id/btnVoltar"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Voltar"
-        android:textSize="11sp"
-        android:textColor="@color/fundo"
-        android:backgroundTint="@color/laranja" />
 
 </LinearLayout>
