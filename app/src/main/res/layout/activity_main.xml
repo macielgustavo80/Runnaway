@@ -1,135 +1,151 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@drawable/bg_screen"
-    android:gravity="center"
-    android:orientation="vertical"
     android:padding="8dp">
 
-    <ImageView
+    <!-- Botões Superiores: Ajustados para não serem cortados em telas redondas -->
+    <ImageButton
         android:id="@+id/btnPerfil"
-        android:layout_width="24dp"
-        android:layout_height="24dp"
+        android:layout_width="26dp"
+        android:layout_height="26dp"
+        android:background="?android:attr/selectableItemBackgroundBorderless"
         android:src="@drawable/ic_person"
+        android:scaleType="fitCenter"
+        android:padding="4dp"
         android:contentDescription="@string/perfil"
-        android:layout_marginBottom="2dp"
-        android:clickable="true"
-        android:focusable="true" />
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="12dp"
+        android:layout_marginStart="12dp" />
 
+    <ImageButton
+        android:id="@+id/btnExitApp"
+        android:layout_width="26dp"
+        android:layout_height="26dp"
+        android:background="?android:attr/selectableItemBackgroundBorderless"
+        android:src="@android:drawable/ic_menu_close_clear_cancel"
+        android:scaleType="fitCenter"
+        android:padding="4dp"
+        android:contentDescription="Sair"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:tint="@color/laranja"
+        android:layout_marginTop="12dp"
+        android:layout_marginEnd="12dp" />
+
+    <!-- Título -->
     <TextView
         android:id="@+id/txtTitulo"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="@string/runnaway"
         android:textColor="@color/laranja"
-        android:textSize="20sp"
+        android:textSize="11sp"
         android:textStyle="bold"
-        android:letterSpacing="0.02" />
+        app:layout_constraintTop_toBottomOf="@id/btnPerfil"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="-4dp" />
 
-    <TextView
-        android:id="@+id/txtSlogan"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="2dp"
-        android:layout_marginBottom="6dp"
-        android:text="@string/slogan"
-        android:textColor="@color/cinza"
-        android:textSize="10sp" />
-
+    <!-- Timer Central -->
     <TextView
         android:id="@+id/txtTimer"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginBottom="8dp"
         android:text="@string/timer_default"
         android:textColor="@color/branco"
-        android:textSize="24sp"
-        android:textStyle="bold" />
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/txtTitulo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
 
+    <!-- Botão de Play/Stop -->
     <ImageButton
         android:id="@+id/btnPlay"
-        android:layout_width="80dp"
-        android:layout_height="80dp"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
         android:background="@drawable/bg_play_button"
         android:src="@drawable/ic_play"
         android:scaleType="fitCenter"
-        android:padding="22dp"
-        android:contentDescription="@string/iniciar_corrida" />
+        android:padding="12dp"
+        android:contentDescription="@string/iniciar_corrida"
+        app:layout_constraintTop_toBottomOf="@id/txtTimer"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="2dp" />
 
+    <!-- Stats Inferiores -->
     <LinearLayout
+        android:id="@+id/layoutStats"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="10dp"
+        android:orientation="horizontal"
         android:gravity="center"
-        android:orientation="horizontal">
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="12dp">
 
         <LinearLayout
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginEnd="16dp"
+            android:orientation="vertical"
             android:gravity="center"
-            android:orientation="vertical">
-
+            android:layout_marginEnd="10dp">
             <ImageView
-                android:layout_width="20dp"
-                android:layout_height="20dp"
+                android:layout_width="12dp"
+                android:layout_height="12dp"
                 android:src="@drawable/ic_gps"
                 android:contentDescription="@string/gps" />
-
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="2dp"
                 android:text="@string/gps"
                 android:textColor="@color/branco"
-                android:textSize="8sp" />
+                android:textSize="5sp" />
         </LinearLayout>
 
         <LinearLayout
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginEnd="16dp"
+            android:orientation="vertical"
             android:gravity="center"
-            android:orientation="vertical">
-
+            android:layout_marginEnd="10dp">
             <ImageView
-                android:layout_width="22dp"
-                android:layout_height="22dp"
+                android:layout_width="12dp"
+                android:layout_height="12dp"
                 android:src="@drawable/ic_run"
                 android:contentDescription="@string/correndo" />
-
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="2dp"
-                android:text="@string/start_run"
+                android:text="GO"
                 android:textColor="@color/branco"
-                android:textSize="8sp"
+                android:textSize="5sp"
                 android:textStyle="bold" />
         </LinearLayout>
 
         <LinearLayout
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:gravity="center"
-            android:orientation="vertical">
-
+            android:orientation="vertical"
+            android:gravity="center">
             <ImageView
-                android:layout_width="20dp"
-                android:layout_height="20dp"
+                android:layout_width="12dp"
+                android:layout_height="12dp"
                 android:src="@drawable/ic_heart"
                 android:contentDescription="@string/frequencia_cardiaca" />
-
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="2dp"
                 android:text="@string/valor_vazio"
                 android:textColor="@color/branco"
-                android:textSize="8sp" />
+                android:textSize="5sp" />
         </LinearLayout>
     </LinearLayout>
 
-</LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
